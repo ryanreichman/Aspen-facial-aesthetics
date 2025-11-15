@@ -1,0 +1,28 @@
+<header class="header">
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h1>Aspen Facial Aesthetics</h1>
+      </div>
+      <ul class="nav-menu" [class.active]="isMenuOpen">
+        <li class="nav-item">
+          <a href="#home" class="nav-link" (click)="closeMenu()">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link" (click)="closeMenu()">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="#services" class="nav-link" (click)="closeMenu()">Services</a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link" (click)="closeMenu()">Contact</a>
+        </li>
+      </ul>
+      <div class="hamburger" [class.active]="isMenuOpen" (click)="toggleMenu()">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+</header>

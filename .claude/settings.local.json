@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ng version)",
+      "Bash(node:*)",
+      "Bash(npm init:*)",
+      "Bash(npx @angular/cli@latest new:*)",
+      "Bash(mkdir:*)",
+      "Bash(npx @angular/cli@15:*)",
+      "Bash(npx @angular/cli@14:*)",
+      "Bash(ng generate:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,32 @@
+<section id="about" class="about">
+  <div class="container">
+    <div class="section-header">
+      <h2>Professional Excellence in Aesthetic Medicine</h2>
+      <p>Combining over a decade of nursing expertise with advanced aesthetic training</p>
+    </div>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>10+ Years of Healthcare Excellence</h3>
+        <p>With over 10 years of dedicated nursing experience, our practice brings unparalleled medical expertise to the world of facial aesthetics. This extensive healthcare background ensures that every treatment is performed with the highest standards of safety, precision, and patient care.</p>
+
+        <div class="credentials">
+          <div
+            class="credential-item"
+            *ngFor="let credential of credentials"
+          >
+            <i [class]="credential.icon"></i>
+            <div>
+              <h4>{{ credential.title }}</h4>
+              <p>{{ credential.description }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-image">
+        <div class="about-placeholder">
+          <i class="fas fa-user-md"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
